@@ -16,12 +16,17 @@ Add these entries to VS Code's **User Settings (JSON)** on the host computer:
 {
     "dev.containers.defaultFeatures": {
         "ghcr.io/eitsupi/devcontainer-features/jujutsu-cli:1": {
-            "version": "0.47.1"
+            "version": "0.47.1",
+            "completion": "dynamic"
         }
     },
+    "dev.containers.defaultExtensions": [
+        "openai.chatgpt",
+        "jjx.jjx"
+    ],
     "dotfiles.repository": "YOUR-USERNAME/devcontainer-dotfiles",
     "dotfiles.targetPath": "~/dotfiles",
-    "dotfiles.installCommand": "sh install.sh"
+    "dotfiles.installCommand": "install.sh"
 }
 ```
 
